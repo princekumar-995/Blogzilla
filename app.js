@@ -8,9 +8,7 @@ const app = express();
 const path = require('path');
 
 //extension for ejs template
-const ejsMate = require('ejs-mate'); // ejs-mate is a template engine that extends ejs
-//it add newer functionalities to ejs like layout, partials, etc
-
+const ejsMate = require('ejs-mate'); 
 //middleware 
 const methodOverride = require('method-override');
 
